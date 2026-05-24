@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Warp cache
+.warp_cache/
+
+# Local GUI state
+imgui.ini
+.polyscope.ini
+*:Zone.Identifier
+
+# Copilot / editor
+.codex
+
+# Simulation output
+*.npz
+*.npy
+output/
+
+# Images that are not versioned assets
+image-*.png
+image-*.jpg
+
+docs/
+.venv
